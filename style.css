@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: "Noto Sans", sans-serif;
+    scroll-behavior: smooth;
+    transition: 0.3s;
+}
+
+:root{
+    --principal:rgb(0, 0, 0);
+    --secundario:rgb(255, 255, 255);
+}
+
+main{
+    background-color: var(--principal);
+}
+
+body{
+    color: var(--secundario);
+}
+
+h1{
+font-family: "Noto Sans", sans-serif;
+font-weight: 900;
+font-style: normal;
+
+line-height: 1.2em;
+font-size: 1.5em;
+}
+h2{
+  font-family: "Noto Sans", sans-serif;
+font-weight: 900;
+font-style: normal;
+
+line-height: 1.3em;
+}
+
+h3{
+  font-family: "Noto Sans", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+line-height: 1.2em;
+font-size: 1em;
+}
+
+a{
+    color: var(--secundario);
+  font-family: "Noto Sans", sans-serif;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+p{
+
+  font-family: "Noto Sans", sans-serif;
+    line-height: 1.2em;
+}
+
+button{
+  font-family: "Noto Sans", sans-serif;
+color: var(--secundario);
+    background-color: var(--principal);
+    font-weight: 900;
+    font-style: italic;
+    padding: 0.8em 0.8em;
+    border: none;
+    text-align: center;
+    text-transform: uppercase;
+    border: 1px solid var(--secundario);
+    cursor: pointer;
+}
+
+header{
+    background-color: var(--principal);
+    width: 100%;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--secundario);
+}
+
+#logo{
+    width: 25vw;
+    padding: 0;
+    display: block;
+    padding-left: 0.4em;
+
+}
+
+#hamburguesa{
+    width: 7vw;
+    padding: 0;
+    display: block;
+    margin-right: 0.8em;
+}
+
+nav{
+    display: none;
+}
+
+
+#inicio{
+    background-image: url(resource/header.jpg);
+    background-position: center;
+    width: 100vw;
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:end;
+}
+
+.txt-inicio{
+    padding-bottom: 2em;
+    margin: 0 0.8em;
+}
+
+.txt-inicio h1{
+    padding-bottom: 0.5em;
+    width: 100%;
+}
+.txt-inicio p{
+    padding-bottom: 1em;
+    width: 90%;
+}
+
+h2{
+    margin:0.8em 0;
+}
+
+
+#tienda img{
+    width: 100%;
+    height: 25vh;
+    object-fit:cover;
+    cursor: pointer;
+}
+
+.div-tienda{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 90%;
+    height: 100%;
+    justify-content: center;
+}
+
+#tienda article{
+    width: 43vw;
+    height: 100%;
+    margin-bottom: 2.5em;
+    display: flex;
+    flex-direction: column;
+    gap:1.2em;
+    align-items: flex-start;
+
+}
+
+#article5{
+    flex-grow: 1;
+}
+
+#tienda article p{
+    font-size: 0.7em;
+    line-height: 1.2em;
+}
+
+#tienda #mysterious{
+    display: none;
+}
+
+
+#pc-nosotros{
+    display: none;
+}
+
+#faq #faq-pc{
+    display: none;
+}
+
+
+#nosotros{
+    display: flex;
+    flex-direction: column;
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 90%;
+    height: 100%;
+    justify-content: center;
+    padding: 5em 0;
+}
+
+#nosotros img{
+    width: 100%;
+    height: auto;
+    object-fit:cover;
+    background-position:top;
+    cursor: pointer;
+}
+
+.div-faq{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#faq{
+    display: flex;
+    flex-direction: column;
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 90%;
+    height: 100%;
+    justify-content: center;
+    padding: 0 0 5em 0;
+}
+
+#faq article{
+    border: 1px solid var(--secundario);
+    padding: 30px 20px;
+    margin-bottom: 2em;
+    width: 100vw;
+    cursor: pointer;
+}
+
+
+#faq article p{
+    font-size: 0.8em;
+    padding-top: 10px;
+}
+
+#faq h2{
+    margin-bottom: 2em;
+}
+
+#faq a{
+    text-decoration:underline;
+    text-transform: none;
+}
+
+footer{
+    display: flex;  
+    flex-direction: row;
+    max-width: 1280px;
+    margin: 0 auto;
+    width: 90%;
+    height: ;
+    justify-content: space-between;
+    padding: 2em 0;
+    border-top: 1px solid white;
+}
+
+footer a{
+    display: flex;
+    font-size: 0.5em;   
+    color: #7f7f7f;
+    text-decoration: underline;
+}
+
+footer a:hover{
+    color: var(--secundario);
+}
+
+footer article img{
+    width: 35px;
+    padding: 0 5px;
+}
+
+footer article{
+    display: flex;
+    padding: 0;
+}
+
+
+
+
+
+#inicio-creditos{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url(resource/header-creditos.png);
+    background-position: center;
+    background-size: cover;
+}
+
+#inicio-creditos h1{
+    padding-bottom: 0.5em;
+}
+#inicio-creditos p{
+    padding-bottom: 1em;
+    width: 300px;
+}
+
+span{
+    font-style: italic;
+
+}
+
+span:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+@media all and (min-width:768px){
+
+    #hamburguesa{
+        display: none;
+    }
+
+    header{
+        justify-content: space-between  ;
+    }
+
+    nav{
+        display: flex;
+        justify-content: end;
+        margin-right: 0.8em;
+    }
+
+    nav a{
+        padding-left:1.5em;
+    }
+
+
+    #logo{
+        width: 15vw;
+    }
+
+    #Aselect{
+        font-weight: 900;
+    }
+
+    nav a:hover{
+        text-decoration: underline;
+    }
+
+    button:hover{
+        background-color: var(--secundario);
+        color: var(--principal);
+    }
+
+    
+    #tienda article{
+       flex-grow:1 ;
+       flex-basis: 200px;
+       padding: 0.5em;
+    }
+
+    #divNosotros{
+        display: flex;
+        width: 90%;
+
+    }
+
+    #nosotros img{
+        display: flex;
+        width: 30vw;
+        height: 25vh;
+
+    }
+
+    #faq #faq-pc{
+        display: flex;
+        flex-direction: column;
+    }
+
+    #faq article{
+        flex-grow:1;
+        flex-basis: 190px;
+        margin: 5px;
+    }
+
+    #faq article h3{
+        font-size: 0.8em;
+    }
+
+    #faq article p{
+        font-size: 0.7em;
+    }
+
+    #faq article:hover{
+        background-color: var(--secundario);
+        color: var(--principal);
+    }
+
+}
+
+
+@media all and (min-width:1200px){
+
+    header{
+        position: fixed;
+        z-index: 1;
+    }
+    #logo{
+        width:10vw;
+        padding:0;
+        margin-left: 7%;
+    }
+
+    nav{
+        margin-right: 7%;
+        padding: 0;
+    }
+
+    .txt-inicio{
+        margin-left: 7%;
+    }
+
+    .txt-inicio h1{
+        font-size: 2em;
+    }
+
+    .txt-inicio p{
+    font-size: 1.2em;
+    padding-bottom: 1em;
+    width: 40%;
+    }
+
+    #tienda h2{
+        display: flex;
+        justify-content: center;
+        font-size: 1.5em;
+        margin-bottom: 50px;
+    }
+
+    #tienda #mysterious{
+        display: flex;
+    }
+
+    #tienda #mysterious h3{
+        color: rgb(0, 170, 255);
+
+    }
+
+    #tienda article{
+       flex-grow:1 ;
+       flex-basis: 300px;
+       padding: 0.5em;
+    }
+
+    #nosotros h2{
+        display: flex;
+        justify-content: center;
+        font-size: 1.5em;
+        margin-bottom: 50px;
+    }
+
+    #nosotros{
+        display: flex;
+        justify-content: center;
+    }
+
+    .divNosotros article img{
+        background-position: top;
+    }
+
+    #pc-nosotros {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    #faq{
+        margin-top: 50px;
+    }
+    #faq article{
+        flex-grow:1;
+        flex-basis: 400px;
+        margin: 5px;
+    }
+
+    #faq h2{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 50px;
+        font-size: 1.5em;
+    }
+
+    #article5 img{
+        object-position: top 37% left 0;
+    }
+    #mysterious img{
+        object-position: top 37% left 0;
+    }
+
+    #fest img{
+        object-position: top 15% left 0;
+    }
+}
